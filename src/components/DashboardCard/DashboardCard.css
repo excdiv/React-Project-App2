@@ -1,0 +1,54 @@
+.app-container {
+    display: flex;
+    flex-direction: column;
+    max-width: 75rem;
+    margin-top: -24rem;
+    gap: 10px;
+    padding: 1rem;
+    border-radius: 1rem;
+    background-color: #ffffff;
+  }
+
+  
+
+  
+  table {
+    border-collapse: collapse;
+    width: 100%;
+  }
+  
+  th,
+  td {
+    border: 1px solid #ffffff;
+    text-align: left;
+    padding: 8px;
+    font-size: 32px;
+  }
+  
+  td {
+    background-color: #ffffff;
+  }
+
+  .top--tree {
+
+    background-color: #E9EFEC;
+
+  }
+
+  .contact {
+    padding: 1rem;
+  }
+  
+  .end--text {
+    display: flex;
+    justify-content: end;
+  }
+
+  .span {
+    display: flex;
+    justify-content: end;
+  }
+
+  .main {
+    padding: 1rem;
+  }

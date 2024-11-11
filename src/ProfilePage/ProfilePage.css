@@ -1,0 +1,43 @@
+/* .back-button {
+    display: flex;
+    align-items: center;
+    background-color: whitesmoke;
+    border: none;
+    color: #333;
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+  } */
+.back-button-container {
+    display: flex;
+    align-items: center; /* Vertically aligns the items */
+    gap: 10px; /* Adds some space between the button and the name */
+    margin-bottom: 20px;
+    
+}
+
+.back-button {
+    /* background-color: transparent;
+    border: none; */
+    cursor: pointer;
+    font-size: 18px;
+    background-color: whitesmoke;
+    border: none;
+    color: #333;
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.btn--name {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0;
+}
+
+
+

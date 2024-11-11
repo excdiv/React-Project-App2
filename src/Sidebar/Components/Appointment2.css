@@ -1,0 +1,73 @@
+.main-content-container {
+    display: flex;
+    gap: 25px;
+    height: 100vh; /* Full viewport height */
+  }
+  
+  /* Sidebar styling */
+  .main-content-container .sidebar {
+    width: 30rem;
+    background-color: #ffffff;
+    padding: 60px;
+    height: 100vh; /* Full height */
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .appoint-time {
+    width: 900px;
+    height: 460px;
+    background-color: #ffffff;
+    border-radius: 5px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse; /* Removes gaps between <th> elements */
+}
+
+.head {
+  font-size: larger;
+  font-weight: 700;
+  margin-bottom: 20px;
+ margin-top: 20px;
+ margin-left: 10px;
+}
+
+thead th {
+    background-color: #ddd; /* Use your desired background color */
+    color: #333;  
+    padding: 10px; 
+    border: none; 
+    font-size: large;
+    font-weight: 700;
+} 
+
+tbody td {
+    padding: 20px;
+    border: none; 
+    font-size: medium;
+    font-weight: 400;
+    border-bottom: 1px solid #ddd;
+
+}
+
+.col {
+  color: #FA812F;
+}
+
+.col2 {
+  color: #e62d2d;
+}
+
+.col3 {
+  color: #86D293;
+}
+
+/* .eye-icon2 {
+  background-color: #f8f8f8;
+  border-radius: 3px solid #333;
+} */

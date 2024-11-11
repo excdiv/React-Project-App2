@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+}
+
+.nav--sec {
+    width: 25rem;
+    height: 80rem;
+    position: fixed; /* Fix the sidebar to the left */
+    top: 0;
+    left: 0;
+    background-color: white;
+    color: #000;
+    padding-top: 9rem;
+    transition: 0.3s;
+    box-shadow: 2rem 0 2rem gray;
+
+}
+
+.nav--orderedlist{
+    list-style: none;
+    padding: 6rem;
+}
+
+.nav--list{
+    padding: 1.5rem;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1.2rem;
+    
+}
+

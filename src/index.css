@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+* {
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+  box-sizing: border-box;
+  font-family: poppins;
+}
+
+
+
+.route--container{
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10rem;
+  flex-direction: row;
+  width: 100%;
+  overflow: hidden;
+  height: 100%;
+}
+
+/* .content--container {
+  display: flex;
+  overflow: auto;
+  flex-direction: column;
+} */
+
+/* Dashboard.css */
+
+/* Main container for the Dashboard layout */
+.body--container {
+  display: flex; /* This makes the sidebar and content appear side-by-side */
+  height: 100vh; /* Ensure the height takes full viewport height */
+}
+
+/* Fixed Navbar styling */
+.navbar--container {
+  display: flex;
+  width: 25rem; /* Fixed width of sidebar */
+  position: fixed; /* Keeps the sidebar in a fixed position */
+  top: 0;
+  left: 0;
+  height: 100%;
+  background-color: #2d3436;
+  z-index: 10; /* Ensures the Navbar stays on top */
+}
+
+/* Content container that adjusts next to the fixed navbar */
+.content--container {
+  margin-left: 400px; /* Leaves space for the fixed sidebar */
+  flex-grow: 1; /* Makes the content take the remaining space */
+  padding: 50px;
+  background-color: #f0f0f0;
+  overflow-y: scroll;
+}

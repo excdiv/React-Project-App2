@@ -1,0 +1,95 @@
+/* Styling for the sidebar container */
+.sidebar {
+  width: 30rem;
+  background-color: #ffffff;
+  padding: 60px;
+  height: 100vh; /* Full height */
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+}
+
+.sidebar--patient-info {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.sidebar--patient-info div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.patient-image {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.patient-name {
+  color: #000;
+  font-size: 20px;
+}
+
+.patient-email {
+  color: #a4b0be;
+  font-size: 14px;
+
+}
+
+.patient-phone {
+  color: #000;
+  font-size: 15px;
+}
+
+/* Styling for the links container */
+.sidebar--links {
+  list-style: none;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 1.1rem;
+  width: 100%;
+}
+
+/* Individual list items */
+.sidebar--links li {
+  width: 100%;
+  display: flex;
+  
+}
+
+/* Styling for each link */
+.sidebar--links li a {
+  text-decoration: none;
+  color: #333;
+  background-color: #f3f3f3;
+  font-size: 18px;
+  padding: 20px 15px;
+  width: 100%;
+  display: block;
+  border-radius: 8px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Hover effect for the links */
+.sidebar--links li a:hover {
+  background-color: #dffcf1;
+  color: #00945b;
+}
+
+/* Active link styling */
+.sidebar--links li a.active {
+  background-color: #E9EFEC;
+  color: #00945b;
+}

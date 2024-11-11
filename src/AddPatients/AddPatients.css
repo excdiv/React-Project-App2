@@ -1,0 +1,91 @@
+.add-patient-container {
+    max-width: 103rem;
+    height: 82rem;
+    margin: 0 auto;
+    margin-right: 40px;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* h2 {
+    margin-bottom: 40px;
+  } */
+  
+  /* .add-patient-form {
+    display: flex;
+    flex-direction: column;
+  } */
+
+  .add-patient-form {
+    margin-bottom: 40px;
+  }
+  
+  .form-group {
+    margin-bottom: 30px;
+    font-size: larger;
+    font-weight: 400;
+  }
+
+  input {
+    height: 50px;
+  }
+
+  select {
+    height: 50px;
+  }
+  
+  .form-group label {
+    font-weight: 600;
+    margin-bottom: 10px;
+    display: block;
+  }
+  
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    width: 100%;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+  }
+  
+  textarea {
+    resize: vertical;
+    height: 100px;
+  }
+  
+  .form-buttons {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .save-btn, .delete-btn {
+    padding: 10px 20px;
+    font-size: 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 45%;
+  }
+  
+  .save-btn {
+    background-color: #4c956c;
+    color: white;
+    border: none;
+  }
+  
+  .delete-btn {
+    background-color: #4c956c;
+    color: white;
+    border: none;
+  }
+  
+  .save-btn:hover {
+    background-color: #5b886f;
+  }
+  
+  .delete-btn:hover {
+    background-color: #5b886f;
+  }
+  

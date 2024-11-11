@@ -1,0 +1,231 @@
+.patients-table-container {
+    padding: 20px;
+    overflow: hidden;
+    background-color: white;
+    border-radius: 5px;
+  }
+  
+  .table-title {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+  
+  .filters-container {
+    display: flex;
+    align-items: center;
+    gap: 90px; /* Space between filters */
+    margin-bottom: 20px;
+    padding: 20px;
+  }
+  
+  .search-input {
+    padding: 5px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    width: 17rem;
+    height: 3.5rem;
+  }
+
+  .sort-select, .gender-select {
+    padding: 5px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    width: 17rem;
+    height: 3.5rem;
+    margin-right: 10px;
+  }
+
+  /* Flexbox to position the image and name side by side */
+.name-column {
+  display: flex;
+  align-items: center; /* Aligns the image and name vertically */
+}
+
+/* Rounded profile image */
+.profile-image {
+  width: 40px;   /* Adjust the size of the image */
+  height: 40px;  /* Ensure height matches width for a perfect circle */
+  border-radius: 50%;  /* This makes the image circular */
+  object-fit: cover;   /* Ensures the image covers the box properly */
+  margin-right: 10px;  /* Space between the image and the name */
+}
+
+/* Optional: You can style the name if needed */
+.patient-name {
+  font-size: 20px;   /* Adjust font size */
+  
+}
+
+
+ /* Styles for Male gender */
+.gender-column.Male {
+   /* Light blue */
+  color: #4c956c; /* Dark blue for text */
+  border-radius: 40px;
+}
+
+/* Styles for Female gender */
+.gender-column.Female {
+ /* Light pink */
+  color: #f3722c; /* Dark red for text */
+  border-radius: 40px;
+}
+
+  .calendar-dropdown {
+    position: relative;
+  }
+  
+  .calendar-toggle {
+    padding: 5px 10px;
+    border-radius: 4px;
+    background-color: #4c956c;;
+    color: white;
+    border: none;
+    cursor: pointer;
+    width: 17rem;
+    height: 3.5rem;
+    
+  }
+  
+  .calendar-toggle:hover {
+    background-color: #4c956c;
+  }
+  
+  .calendar-container {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 1;
+    border: 1px solid #ccc;
+    background-color: white;
+    padding: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .patients-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    font-size: larger;
+    font-weight: 300;
+  }
+  
+  .patients-table th, .patients-table td {
+    padding: 10px;
+    font-size: larger;
+    text-align: left;
+  }
+  
+  .patients-table th {
+    background-color: #f2f2f2;
+  }
+
+  .patients-table td {
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+  
+  /* Styling for the Action Button (Three Dots) */
+.action-button {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 0;
+  /* margin: 0; */
+  margin-left: 30px;
+  
+}
+
+/* Dropdown Menu Styling */
+.dropdown-menu {
+  position: absolute;
+  background-color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 10px;
+  z-index: 1000;
+}
+
+.dropdown-item {
+  display: block;
+  padding: 5px 10px;
+  cursor: pointer;
+  text-align: left;
+  background-color: white;
+  color: #000;
+  border: none;
+  width: 100%;
+}
+
+.dropdown-item:hover {
+  background-color: #f0f0f0;
+}
+
+/* Styling for table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+
+}
+
+td {
+  position: relative;
+}
+
+/* General styles */
+.patients-table-container {
+  position: relative;
+}
+
+.patients-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.patients-table th, .patients-table td {
+  padding: 10px;
+  text-align: left;
+}
+
+/* Button Wrapper */
+.table-button-wrapper {
+  display: flex;
+  justify-content: flex-end; /* Aligns the button to the right */
+  padding-right: 20px; /* Adjust padding to match table content alignment */
+}
+
+/* Bouncing Plus Button */
+.add-patient-button {
+  background-color: #4c956c;
+  border: none;
+  color: white;
+  font-size: 30px;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  animation: bounce 2s infinite;
+}
+
+/* Bounce animation */
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.add-patient-button:hover {
+  background-color: #4c956c;
+}

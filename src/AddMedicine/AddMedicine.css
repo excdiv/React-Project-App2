@@ -1,0 +1,157 @@
+/* Modal overlay to cover the entire screen */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+/* Modal itself */
+.modal {
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    width: 500px;
+    height: 860px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    position: relative;
+    display: flex;
+    flex-direction: column; /* Stack content vertically */
+}
+
+/* Header of the modal (Title and Close button) */
+.modal-header {
+    display: flex;
+    justify-content: space-between; /* Space between the title and close button */
+    align-items: center; /* Vertically center both items */
+    margin-bottom: 20px;
+}
+
+.modal h3 {
+    margin: 0;
+}
+
+.medicine-form label {
+    font-size: large;
+    font-weight: 600;
+    /* display: flex;
+    align-items: flex-start; */
+}
+
+/* Close button */
+button.close-modal {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    font-size: 1.5em;
+    color:  red;
+    cursor: pointer;
+}
+
+/* Form inputs inside the modal */
+.modal input,
+.modal select,
+.modal textarea {
+    width: 100%; /* Make the input fields take up full width */
+    padding: 10px;
+    margin-bottom: 15px; /* Space between input fields */
+    border: 1px solid #ccc; /* Light border */
+    border-radius: 4px; /* Rounded corners */
+    box-sizing: border-box; /* Ensure padding doesn't affect width */
+}
+
+/* Styling for textarea */
+.modal textarea {
+    height: 80px; /* Set a fixed height for the textarea */
+    resize: vertical; /* Allow vertical resizing */
+}
+
+/* Choose Medicine button */
+.choose-medicine-button {
+    width: 100%; /* Full width */
+    padding: 10px;
+    background-color: transparent;
+    color: #4c956c;
+    border: 2px dotted #4c956c;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+    text-align: center;
+    display: block;
+}
+
+.choose-medicine-button:hover {
+    background-color: #f0f8ff; /* Light blue background on hover */
+    color: #4c956c;
+    border-color: #4c956c;
+}
+
+/* Dosage checkboxes styling */
+.dosage-checkboxes {
+    margin-bottom: 15px;
+}
+
+.dosage-checkboxes label {
+    display: inline-block;
+    margin-right: 10px;
+    font-size: 1em; /* Smaller font size */
+    font-weight: 500;
+}
+
+.dosage-checkboxes input[type="checkbox"] {
+    transform: scale(1.2); /* Shrink checkbox size */
+    margin-right: 5px; /* Add space between checkbox and label text */
+    width: 30px; /* Prevents checkbox from taking up too much space */
+    height: auto;
+}
+
+
+
+.add-button {
+    width: 100%; /* Full width */
+    padding: 10px 0;
+    background-color: #4c956c;
+    color: #fff;
+    border: 2px dotted #4c956c;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+    text-align: center;
+    display: block; 
+}
+
+/* Summary section inside modal */
+.summary {
+    margin-top: 15px;
+    font-size: 0.9em;
+    color: #333;
+    margin-bottom: 35px;
+}
+
+/* Dotted border for Add Item button */
+.add-medicine-button {
+    width: 100%; /* Full width */
+    padding: 10px 0;
+    background-color: transparent;
+    color: #4c956c;
+    border: 2px dotted #4c956c;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+    text-align: center;
+    display: block;
+}
+
+.add-medicine-button:hover {
+    background-color: #f0f8ff; /* Light blue background on hover */
+    color: #4c956c;
+    border-color: #4c956c;
+}

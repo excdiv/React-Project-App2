@@ -1,0 +1,151 @@
+.main-content-container {
+  display: flex;
+  gap: 25px;
+  height: 100vh; /* Full viewport height */
+}
+
+/* Sidebar styling */
+.main-content-container .sidebar {
+  width: 30rem;
+  background-color: #ffffff;
+  padding: 60px;
+  height: 100vh; /* Full height */
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+}
+
+/* Medical record content */
+.medical-record-container {
+  flex: 1; /* Take up remaining space beside sidebar */
+  padding: 20px;
+  border-radius: 5px;
+  background-color: #ffffff;
+  overflow-y: auto; /* Scrollable if content overflows */
+  
+}
+
+/* Other CSS rules can remain the same as before */
+
+/* Header Section */
+.header-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Add record button styling */
+.add-record-button {
+  background-color: #00945b;
+  color: white;
+  padding: 20px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+.add-record-button:hover {
+  background-color: #00945b;
+}
+
+/* Record Details */
+.record-details {
+  background-color: white;
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: #E9EFEC;
+  border: 1px solid #ddd;
+  padding-right: 30px; /* Adds extra padding on the right for more space */
+}
+
+/* Row for each record field (complaint, diagnosis, etc.) and icons */
+.record-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px; /* Adds space between rows */
+}
+
+/* Keep the date aligned to the left */
+.date {
+  flex: 0 0 auto; /* Prevents the date from growing or shrinking */
+  margin-right: auto; /* Pushes the icons to the right */
+}
+
+/* Center the text part of each row */
+.details {
+  flex: 1; /* Allows the details section to take remaining space */
+  display: flex;
+  justify-content: center; /* Centers the text horizontally */
+  align-items: center; /* Centers the text vertically */
+  text-align: center; /* Centers text alignment within the div */
+}
+
+/* Icons beside each row */
+.icons {
+  display: flex;
+  gap: 15px; /* Space between the view and delete icons */
+  margin-left: 10px; /* Adds space between icons and the record details */
+}
+
+/* Individual icon styles */
+.view-icon,
+.delete-icon {
+  cursor: pointer;
+  padding: 5px; /* Adds padding around each icon to keep them from touching the edges */
+  background-color: #ffffff;
+  border-radius: 2px;
+  
+}
+
+.view-icon {
+  color: #00945b;
+}
+
+.delete-icon {
+  color: red;
+}
+
+/* Modal overlay to cover the entire screen */
+.modal-overlay {
+position: fixed;
+top: 0;
+left: 0;
+right: 0;
+bottom: 0;
+background: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+display: flex;
+align-items: center;
+justify-content: center;
+z-index: 1000;
+}
+
+/* Modal box styling */
+.modal {
+background: white;
+padding: 20px;
+border-radius: 8px;
+width: 400px;
+max-width: 100%; /* Makes it responsive on smaller screens */
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+text-align: center;
+position: relative;
+}
+
+/* Close and action buttons styling */
+button {
+margin-top: 10px;
+padding: 8px 16px;
+border: none;
+border-radius: 4px;
+cursor: pointer;
+}
+
+.delete-confirm-button {
+background-color: #d9534f;
+color: white;
+margin-left: 10px;
+}
+

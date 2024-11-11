@@ -1,0 +1,75 @@
+/* Health Container Styling */
+.health-container {
+    width: 100%;
+    max-width: 1000px;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+}
+
+.health-container form > div {
+    margin-bottom: 15px;
+}
+
+.health-container label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.health-container input[type="text"],
+.health-container select,
+.health-container textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: #f9f9f9;
+    transition: border-color 0.3s;
+}
+
+.health-container input[type="text"]:focus,
+.health-container select:focus,
+.health-container textarea:focus {
+    border-color: #4c956c;
+    outline: none;
+}
+
+.health-container textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+/* Save Changes Button Styling */
+.change--container {
+    display: flex;
+    width: 100%;
+}
+
+.change-btn {
+    width: 100%;
+    background-color: #4c956c;
+    color: #ffffff;
+    padding: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s;
+}
+
+.change-btn:hover {
+    background-color: #3a764d;
+}
+
+.change-btn svg {
+    margin-left: 8px;
+}

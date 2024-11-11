@@ -1,0 +1,327 @@
+.chart-container {
+    display: flex; /* Use flexbox */
+    gap: 20px; /* Space between the charts */
+    flex-wrap: wrap; /* Allows wrapping if the screen is small */
+    justify-content: space-between; /* Distributes space between charts */
+    margin-top: 2rem;
+}
+
+.custom-bar-chart {
+    flex: 1; /* Ensures equal width for each chart */
+    padding: 20px;
+    display: flex;
+    overflow: hidden;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: #f9f9f9;
+    border-radius: 0.5rem;
+    min-width: 250px;
+    gap: 0.8rem;
+    max-width: 100%;
+    border: 1px solid #dfdfdf;
+    /* box-shadow: 0 0.5rem 1rem rgba(128, 128, 128, 0.137); */
+
+}
+
+
+/* Ensuring the area chart is slightly larger */
+.custom-bar-chart2, .area-chart-container {
+    flex: 1; 
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 0.5rem;
+    min-width: 12.5rem; 
+    max-width: 90%;
+    width: 90.5rem; /* Set a fixed width */
+    height: 31.25rem; 
+    box-shadow: 1rem 0 1rem 0 gray;
+    display: flex;
+    justify-content: center;
+    align-items: center; /* Center the chart vertically */
+}
+
+.custom-bar-chart h2 {
+    font-size: 1.3rem;
+}
+
+.custom-bar-chart2, .area-chart-container h2 {
+    display: flex;
+    align-items: center;
+}
+
+/* .custom-bar-chart2, .area-chart-container h3 {
+    display: flex;
+    margin-bottom: 25rem;
+
+} */
+
+.custom-bar-chart2 .area-chart-container .value {
+    display: flex;
+    justify-content: start;
+}
+
+
+/* Adding margin and styling for individual charts */
+.patients-chart .chart-header div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 3rem;
+    height: 3rem;
+    background-color: #e4f8f0;
+    border-radius: 0.5rem;
+}
+
+.patients-chart .chart-header div svg {
+    color: #00945b;
+}
+
+.appointments-chart .chart-header div svg {
+    color: #ffc756;
+}
+
+.prescriptions-chart .chart-header div svg {
+    color: #19b65a;
+}
+
+.total-earnings-chart .chart-header div svg {
+    color: #d1344e;
+}
+
+.appointments-chart .chart-header div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 3rem;
+    height: 3rem;
+    background-color: #fff3df;
+    border-radius: 0.5rem;
+}
+
+.prescriptions-chart .chart-header div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 3rem;
+    height: 3rem;
+    background-color: #e7fff1;
+    border-radius: 0.5rem;
+}
+
+.total-earnings-chart .chart-header div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 3rem;
+    height: 3rem;
+    background-color: #ffeaee;
+    border-radius: 0.5rem;
+}
+
+.chart-header {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: row;
+    width: 100%;
+    gap: 1rem;
+}
+
+.bar {
+    background-color: #E9EFEC;
+    border-radius: 0.75rem;
+}
+
+
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .chart-container {
+        flex-direction: column; /* Stacks the charts vertically on smaller screens */
+    }
+}
+
+.chart--wrapper {
+    display: flex; /* Positions children side by side */
+    justify-content: space-between; /* Space between chart and side container */
+    align-items: flex-start; /* Align items at the top */
+    padding: 20px;
+}
+
+.first {
+    flex-grow: 1;/* Allows the chart to grow and take up available space */
+    min-width: 0; /*Ensures the chart doesn’t shrink to a smaller width*/
+    margin-right: 1.25rem; /*Adds space between the chart and the side container*/
+    max-width: 90rem; /* Set a max-width to limit the size */
+}
+
+.side--container {
+    flex-shrink: 0; 
+    display: flex;
+    flex-direction: column; /* Stack cards vertically */
+    gap: 20px; /* Space between the cards */
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 0.5rem;
+    margin-top: 0.9rem;
+    min-width: 250px;
+    max-width: 350px; /* Ensure the card wrapper doesn't stretch too much */
+}
+
+.profile-bar1 {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: start;
+    gap: 1rem;
+    cursor: pointer;
+  }
+
+  .profile-img-container1 {
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    overflow: hidden;
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: 50%;
+  }
+
+  .profile-img-container img {
+    width: 7rem;
+  }
+
+
+.side--text{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.text{
+    font-size: 1.2rem;
+}
+
+.side--num{
+    font-size: 1.2rem;
+    color: grey;
+}
+
+.span--text{
+    color: grey;
+    display: flex;
+    justify-content: end;
+    text-decoration-line: underline;
+}
+
+.appoint--time-container {
+    max-width: 400px;  /* Adjust this width as needed */
+    margin-left: auto; /* This pushes the container to the right */
+    margin-top: -35rem;
+    background-color: white;
+    width: 30%; /* Adjust width as needed */
+    padding: 20px; /* Add some padding inside the container */
+    border-radius: 8px; /* Optional: Round the corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Optional: Add a subtle shadow */
+}
+
+.appoint--time {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end; /* Align all items to the right side */
+    margin-bottom: 1rem;
+    padding-right: 20px; /* Add some padding to avoid clipping */
+    margin-top: 3rem;
+}
+
+.appoint-item {
+    display: flex;
+    align-items: center;
+  
+    position: relative;
+}
+
+.icon-line-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-right: 2rem;
+}
+
+.icon-line-container .vertical-line {
+    position: relative;
+    top: 0px;
+    width: 2px;
+    margin-left: 2px;
+    height:100px !important; /* Adjust as needed */
+    background-color: #ccc;
+    
+}
+
+
+.icon-line-container-2 {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    left: 8px;
+    align-items: center;
+    margin-right: 2rem;
+}
+
+.vertical-line-1 {
+    position: relative;
+    top: 0px;
+    width: 0.140rem;
+    left: -1px;
+    height:4.785rem !important; /* Adjust as needed */
+    background-color: #ccc;
+}
+
+
+.vertical-line-2 {
+    position: relative;
+    top: 0px;
+    width: 2px;
+    left: -1px;
+    height:100px !important; /* Adjust as needed */
+    background-color: #ccc;
+}
+
+.vertical-line-3 {
+    position: relative;
+    top: 0px;
+    width: 0.140rem;
+    left: -1px;
+    height:40px !important; /* Adjust as needed */
+    background-color: #ccc;
+}
+
+
+.icon-line-container-3 {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    margin-right: 32px; 
+    align-items: center;
+    top:-32px;
+}
+
+
+.text-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.text-container h3 {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.text-container span {
+    font-size: 0.9rem;
+    color: #777;
+}
+
+/* Optional: hide the vertical line for the last item */
+/* .appoint-item:last-child .icon-line-container .vertical-line {
+    display: none;
+} */

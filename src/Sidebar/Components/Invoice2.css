@@ -1,0 +1,25 @@
+.main-content-container {
+    display: flex;
+    gap: 25px;
+    height: 100vh; /* Full viewport height */
+  }
+  
+  /* Sidebar styling */
+  .main-content-container .sidebar {
+    width: 30rem;
+    background-color: #ffffff;
+    padding: 60px;
+    height: 100vh; /* Full height */
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .appoint-head {
+    width: 900px;
+    height: 355px;
+    background-color: #ffffff;
+    border-radius: 5px;
+  }

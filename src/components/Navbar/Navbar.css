@@ -1,0 +1,53 @@
+.nav--sec {
+    width: 25rem;
+    height: 80rem;
+    position: fixed; /* Fix the sidebar to the left */
+    top: 0;
+    left: 0;
+    background-color: white;
+    color: #000;
+    padding-top: 9rem;
+    transition: 0.3s;
+    box-shadow: 0.5rem 0 0.5rem rgba(128, 128, 128, 0.137);
+  
+  }
+  
+  
+  .nav--orderedlist{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    width: 100%;
+    list-style: none;
+    padding: 4rem 2rem;
+  }
+  
+  .nav--list{
+    display: flex;
+    align-items: center;
+    padding: 1.5rem 1.5rem 1.5rem;
+    gap: 1.5rem;
+    font-family: Poppins;
+    font-size: 1.2rem;
+    width: 21rem;
+  }
+  
+  .nav--list, .nav--list:visited{
+    text-decoration: none ;
+    color: #333;
+  }
+  
+  
+  .nav--list:hover {
+    background-color: #E9EFEC;
+    color: #00945b;
+    border-radius: 0.7rem;
+  }
+  
+  .fonts {
+    display: flex;
+    align-items: center;
+    color: #00945b;
+    text-decoration: none;
+  }
