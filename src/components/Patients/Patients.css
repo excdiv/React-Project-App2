@@ -14,14 +14,14 @@
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   background-color: #f9f9f9;
   text-align: center;
-  width: 500px; /* Fixed width for each container */
+  width: 450px; /* Fixed width for each container */
 }
 
 .icon--container {
     display: flex;
     justify-content: space-between; /* Ensures the icon and text are at opposite ends */
     align-items: center; /* Vertically aligns the icon and text */
-    gap: 23rem;
+    gap: 20rem;
 }
 
 .icon--container2 {

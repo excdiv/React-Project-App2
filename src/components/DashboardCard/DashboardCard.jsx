@@ -28,7 +28,7 @@ const DashboardCard = () => {
                         <td>1</td>
                         <td className="contact">Hugo Loris</td>
                         <td>Mar 12, 2022</td>
-                        <td style={{color: '#00712D', backgroundColor: '#E0FBE2', borderRadius: '2rem'}}>Paid</td>
+                        <td style={{color: '#00712D', borderRadius: '2rem'}}>Paid</td>
                         <td>1000</td>
                         <td>Cash</td>
                     </tr>
@@ -36,7 +36,7 @@ const DashboardCard = () => {
                         <td>2</td>
                         <td className="contact">Mauris Octor</td>
                         <td>Agus 12, 2023</td>
-                        <td style={{color: '#00712D', backgroundColor: '#E0FBE2', borderRadius: '2rem'}}>Paid</td>
+                        <td style={{color: '#00712D',  borderRadius: '2rem'}}>Paid</td>
                         <td>2300</td>
                         <td>NHCF</td>
                     </tr>
@@ -44,7 +44,7 @@ const DashboardCard = () => {
                         <td>3</td>
                         <td className="contact">Micheal Owen</td>
                         <td>Jan 06, 2024</td>
-                        <td style={{color: '#FF6600', backgroundColor: '#FFBF78', borderRadius: '2rem'}}>Pending</td>
+                        <td style={{color: '#FF6600',  borderRadius: '2rem'}}>Pending</td>
                         <td>1200</td>
                         <td>Britarn</td>
                     </tr>
@@ -52,7 +52,7 @@ const DashboardCard = () => {
                         <td>4</td>
                         <td className="contact">Amina Smith</td>
                         <td>Feb 18, 2025</td>
-                        <td style={{color: '#FF0000', backgroundColor: '#FFC3C3', borderRadius: '2rem'}}>Cancel</td>
+                        <td style={{color: '#FF0000',  borderRadius: '2rem'}}>Cancel</td>
                         <td>1400</td>
                         <td>NHCF</td>
                     </tr>
@@ -60,7 +60,7 @@ const DashboardCard = () => {
                         <td>5</td>
                         <td className="contact">Minhall Khan</td>
                         <td>Mar 13, 2022</td>
-                        <td style={{color: '#FF6600', backgroundColor: '#FFBF78', borderRadius: '2rem' }}>Pending</td>
+                        <td style={{color: '#FF6600', borderRadius: '2rem' }}>Pending</td>
                         <td>1230</td>
                         <td>Cash</td>
                     </tr>

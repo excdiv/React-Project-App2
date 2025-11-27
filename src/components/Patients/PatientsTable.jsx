@@ -4,18 +4,17 @@ import { faEye, faTrash } from '@fortawesome/free-solid-svg-icons';
 import { useNavigate } from "react-router-dom";
 import Calendar from "react-calendar";
 import "react-calendar/dist/Calendar.css"; // Calendar's default CSS
-import './PatientsTable.css'
+import './PatientsTable.css';
 
 const initialPatients = [
-  { id: 1, name: "Hugo Lloris", dateCreated: "2024-09-20", gender: "Male", bloodGroup: "O+", age: 29,  profileImage: "/images/man-face.jpg" },
-  { id: 2, name: "Mauris Auctor", dateCreated: "2024-09-18", gender: "Female", bloodGroup: "A-", age: 34, profileImage: "/images/woman-face 1.jpg" },
+  { id: 1, name: "Hugo Lloris", dateCreated: "2024-09-20", gender: "Male", bloodGroup: "O+", age: 29, profileImage: "/images/man-face.jpg" },
+  { id: 2, name: "Mauris Auctor", dateCreated: "2024-09-18", gender: "Female", bloodGroup: "A-", age: 34, profileImage: "/images/man-face.jpg" },
   { id: 3, name: "Micheal Owen", dateCreated: "2024-09-15", gender: "Male", bloodGroup: "B+", age: 40, profileImage: "/images/man-face2.jpg" },
   { id: 4, name: "Sarah Connor", dateCreated: "2024-08-25", gender: "Female", bloodGroup: "AB-", age: 22, profileImage: "/images/first-face.jpeg" },
-  { id: 5, name: "Amina Smith", dateCreated: "2022-08-09", gender: "Female", bloodGroup: "A-", age: 25, profileImage: "/images/woman-face 2.jpg" },
+  { id: 5, name: "Amina Smith", dateCreated: "2022-08-09", gender: "Female", bloodGroup: "A-", age: 25, profileImage: "/images/woman-face 1.jpg" },
   { id: 6, name: "Minhall Khan", dateCreated: "2023-08-22", gender: "Male", bloodGroup: "AB-", age: 51, profileImage: "/images/man-face3.jpg" },
   { id: 7, name: "Alex Morgan", dateCreated: "2022-06-15", gender: "Female", bloodGroup: "AB+", age: 39, profileImage: "/images/woman-face4.jpg" },
-  { id: 8, name: "John Doe", dateCreated: "2023-08-27", gender: "Male", bloodGroup: "O+", age: 45, profileImage: "/images/man-face4.jpg" },
-  // More sample data
+  { id: 8, name: "John Doe", dateCreated: "2023-08-27", gender: "Male", bloodGroup: "O+", age: 45, profileImage: "/images/man-face4.jpg" }
 ];
 
 function PatientsTable() {
@@ -27,7 +26,7 @@ function PatientsTable() {
   const [showCalendar, setShowCalendar] = useState(false); // State to toggle calendar visibility
   const [selectedDate, setSelectedDate] = useState(new Date());
 
-  const navigate = useNavigate();  // Initialize navigate for redirection
+  const navigate = useNavigate();
 
   const filteredPatients = patients
     .filter(patient =>
@@ -42,7 +41,8 @@ function PatientsTable() {
       }
     });
 
-  const toggleDropdown = (id) => {
+  const toggleDropdown = (id, e) => {
+    e.stopPropagation(); // Prevent event propagation
     if (dropdownOpen === id) {
       setDropdownOpen(null); // Close the dropdown if clicked again
     } else {
@@ -71,7 +71,6 @@ function PatientsTable() {
     setShowCalendar(false); // Close calendar after selecting a date
   };
 
-  // Navigate to Add Patient page on button click
   const goToMedicalRecord = () => {
     navigate("/medical-record");
   };
@@ -80,13 +79,9 @@ function PatientsTable() {
     navigate("/add-patient");
   };
 
-
   return (
     <div className="patients-table-container">
-
-      {/* Filters and Calendar */}
       <div className="filters-container">
-        {/* Search Bar */}
         <input
           type="text"
           className="search-input"
@@ -95,20 +90,17 @@ function PatientsTable() {
           onChange={handleSearch}
         />
 
-        {/* Sort Options */}
         <select className="sort-select" value={sortOrder} onChange={handleSort}>
           <option value="newest">Sort by Newest</option>
           <option value="oldest">Sort by Oldest</option>
         </select>
 
-        {/* Gender Filter */}
         <select className="gender-select" value={genderFilter} onChange={handleGenderFilter}>
           <option value="All">All Genders</option>
           <option value="Male">Male</option>
           <option value="Female">Female</option>
         </select>
 
-        {/* Calendar Dropdown */}
         <div className="calendar-dropdown">
           <button className="calendar-toggle" onClick={toggleCalendar}>
             {selectedDate ? selectedDate.toDateString() : "Select Date"}
@@ -121,8 +113,7 @@ function PatientsTable() {
         </div>
       </div>
 
-      {/* Patients Table */}
-      <table className="patients-table">
+      <table className="patients-table3">
         <thead>
           <tr>
             <th>ID</th>
@@ -137,43 +128,37 @@ function PatientsTable() {
         <tbody>
           {filteredPatients.length > 0 ? (
             filteredPatients.map((patient) => (
-              <tr key={patient.id} >
+              <tr key={patient.id}>
                 <td>{patient.id}</td>
                 <td className="name-column">
-                   {/* Display the patient's unique profile image */}
-                 <img 
-                    src={patient.profileImage} 
-                    alt={patient.name} 
-                    className="profile-image"
-                     />
-                 <span className="patient-name">{patient.name}</span>
+                  <img src={patient.profileImage} alt={patient.name} className="profile-image" />
+                  <span className="patient-names">{patient.name}</span>
                 </td>
                 <td>{new Date(patient.dateCreated).toLocaleDateString()}</td>
-                <td className={`gender-column ${patient.gender}`}>
-                  {patient.gender}
-                </td>
+                <td className={`gender-column ${patient.gender}`}>{patient.gender}</td>
                 <td>{patient.bloodGroup}</td>
                 <td>{patient.age}</td>
                 <td>
-                  {/* Action Button with three dots */}
-                  <div
-                    className="action-button"
-                    onClick={() => toggleDropdown(patient.id)}
+                  <div style={{ position: "relative"}}>
+                  <button
+                    className="action-button4"
+                    onClick={(e) => toggleDropdown(patient.id, e)}
                   >
                     ...
-                  </div>
-
-                  {/* Dropdown Menu */}
+                  </button>
                   {dropdownOpen === patient.id && (
                     <div className="dropdown-menu">
                       <button className="dropdown-item" onClick={goToMedicalRecord}>
-                      <FontAwesomeIcon icon={faEye} size="1x" style={{ marginRight: '10px', cursor: 'pointer', color: '#4c956c' }} />
-                        Edit</button>
+                        <FontAwesomeIcon icon={faEye} size="1x" style={{ marginRight: '10px', color: '#4c956c' }} />
+                        View
+                      </button>
                       <button className="dropdown-item">
-                      <FontAwesomeIcon icon={faTrash} size="1x" style={{ cursor: 'pointer', color: '#4c956c', marginRight: '10px' }} />
-                        Delete</button>
+                        <FontAwesomeIcon icon={faTrash} size="1x" style={{ marginRight: '10px', color: '#4c956c' }} />
+                        Delete
+                      </button>
                     </div>
                   )}
+                  </div>
                 </td>
               </tr>
             ))
@@ -182,14 +167,13 @@ function PatientsTable() {
               <td colSpan="7">No patients found</td>
             </tr>
           )}
-          {/* Button Row at the Bottom of the Table */}
-            <tr>
-             <td colSpan="7">
-             <div className="table-button-wrapper">
-                 <button className="add-patient-button" onClick={goToAddPatient}>+</button>
-             </div>
+          <tr>
+            <td colSpan="7">
+              <div className="table-button-wrapper">
+                <button className="add-patient-button" onClick={goToAddPatient}>+</button>
+              </div>
             </td>
-         </tr>
+          </tr>
         </tbody>
       </table>
     </div>

@@ -1,0 +1,79 @@
+.payments--container {
+    display: flex; /* Flexbox enables side-by-side layout */
+    gap: 15px; /* Adds space between each container */
+    justify-content: flex-start; /* Align items to the start, you can also use 'space-between' or 'center' */
+    padding: 10px;
+    overflow: visible;
+    
+}
+
+.payments-1 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* Aligns content to the start */
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #f9f9f9;
+    text-align: left;
+    width: 465px; /* Ensure sufficient width */
+    height: auto; /* Adjust to fit the content dynamically */
+}
+
+
+.icon--container1, .icon--container2, .icon--container3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%; /* Ensures the container spans full width */
+    gap: 1rem; /* Adds space between the text and icon */
+}
+
+
+.text--title {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.header {
+    font-size: 2rem;
+    margin: 0;
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+}
+
+.text {
+    font-size: 1rem;
+    color: grey;
+    font-weight: 400;
+}
+  
+.text span {
+    font-weight: bold;
+    margin-left: 5px;
+    color: #4c956c;
+}
+
+.text2 {
+    font-size: 1rem;
+    color: grey;
+    font-weight: 400;
+}
+
+.text2 span {
+    font-weight: bold;
+    margin-left: 5px;
+    color: #fb5607;
+}
+
+.text3 {
+    font-size: 1rem;
+    color: grey;
+    font-weight: 400;
+}
+
+.text3 span {
+    font-weight: bold;
+    margin-left: 5px;
+    color: #38b000;
+}

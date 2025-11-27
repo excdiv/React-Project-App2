@@ -1,0 +1,103 @@
+.details-container1 {
+    display: flex;
+    flex-direction: column; /* Stack elements vertically */
+    align-items: flex-end; /* Align content to the right */
+    gap: 5px; /* Add space between the lines */
+    text-align: right; /* Align text to the right */
+  }
+  
+  /* First Line (Invoice Number) */
+  .value2 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: #000;
+    margin: 0; /* Ensure no extra spacing */
+  }
+  
+  /* General Styling for Date Text */
+  .details-container1 p {
+    margin: 0; /* Remove default spacing for clean stacking */
+    margin-top: 8px;
+    font-size: 16px;
+    color: #000;
+  }
+
+  .value3 {
+    margin: 0; /* Remove default spacing for clean stacking */
+    margin-top: 8px;
+    font-size: 16px;
+    border: #ddd 1px solid;
+    padding: 8px;
+    border-radius: 3px;
+    box-shadow: 4px 8px rgba(238, 238, 238, 0.1); /* Subtle shadow */
+    color: #000;
+  }
+
+  .paid-button {
+    margin-left: 32rem;
+    background-color: #e8f5ed;
+    color: #4c956c;
+    padding: 8px;
+  }
+
+  .tax {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  /* Modal Overlay */
+.modal-overlay-invoice {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Modal Content */
+.modal-content-invoice {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 350px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+/* Input Fields */
+.modal-content-invoice input {
+  width: 100%;
+  padding: 8px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+/* Buttons */
+.save-btn-invoice {
+  background: #4c956c;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+  width: 100%;
+  border-radius: 5px;
+}
+
+.close-btn-invoice {
+  background: red;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+  width: 100%;
+  border-radius: 5px;
+}

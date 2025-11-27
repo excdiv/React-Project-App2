@@ -8,7 +8,7 @@ function Sidebar() {
     <div className="sidebar">
 
       <div className="sidebar--patient-info">
-        <img
+        <img 
           src="/images/man-face.jpg" // Replace this with the patient's image URL
           alt="Patient"
           className="patient-image"

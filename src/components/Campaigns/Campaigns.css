@@ -1,0 +1,158 @@
+/* .campaigns--content {
+    margin-bottom: 2rem;
+    font-size: 1.5rem;
+    font-weight: bold;
+} */
+
+.campaign-header {
+    display: flex;
+    justify-content: space-between; /* Push items to far ends */
+    align-items: center;
+    margin-bottom: 2rem;
+    font-size: 1rem;
+    font-weight: bold;
+    
+}
+
+.new-campaigns-button {
+    background-color: #4c956c; /* Primary blue */
+    color: #ffffff; /* White text */
+    border: none;
+    border-radius: 8px;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+
+.campaigns-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columns */
+    grid-auto-rows: minmax(150px, auto); /* Adjust row height */
+    grid-gap: 1rem; /* Spacing between cards */
+    margin-top: 1rem;
+}
+
+/* Each card container */
+.campaign-card-container {
+    background-color: #f9f9f9; /* Light gray background for cards */
+    border: 1px solid #ddd; /* Border around each card */
+    border-radius: 8px; /* Rounded corners */
+    padding: 1rem; /* Spacing inside cards */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Styling for the button group */
+.button-group {
+    display: flex;
+    gap: 16px;  /* Increased spacing between buttons */
+    margin-bottom: 17px;
+    width: 100%; /* Ensure full width */
+}
+
+/* Styling for individual buttons */
+.contact-button {
+    flex: 1; /* Distributes equal width among buttons */
+    display: flex;
+    align-items: center;
+    /* justify-content: center; Center text and icon */
+    gap: 8px;
+    padding: 12px 20px; /* Increased padding */
+    border: none;
+    border-radius: 30px;
+    background-color: #f9f9f9;
+    color: black;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.1s ease-in-out, color 0.1s ease-in-out;
+}
+
+/* Active (clicked) state */
+.contact-button.clicked {
+    background-color: #4c956c;
+    color: white;
+}
+
+/* Send Campaign Button */
+.send-campaign-button {
+    width: 100%; /* Takes full parent width */
+    height: 40px;
+    padding: 10px;
+    border: none;
+    border-radius: 3px;
+    background-color: #4c956c; /* Green color */
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    margin-top: 10px; /* Spacing from the form */
+    transition: background-color 0.3s ease-in-out;
+}
+
+/* Hover effect */
+.send-campaign-button:hover {
+    background-color: #3b7b56; /* Slightly darker green */
+}
+
+
+/* Styling for the communication buttons */
+/* .button-group {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.contact-button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    color: black;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+}
+
+.contact-button.clicked {
+    background-color: #4c956c;
+    color: white;
+} */
+
+
+/* .email-button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    color: black;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+  }
+  
+  .email-button.clicked {
+    background-color: #4c956c;
+    color: white;
+  } */
+  
+
+/* Hover effect for cards */
+/* .campaign-card-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+} */
+

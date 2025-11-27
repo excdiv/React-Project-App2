@@ -1,0 +1,281 @@
+.reception--content2 {
+    background-color: #ffffff;
+    border-radius: 10px;
+    height: 500px;
+    padding: 0.2rem 0;
+}
+
+.reception {
+    margin-left: 7px;
+}
+
+.search-container {
+    margin-left: 20px;
+    margin-top: 20px;
+    width: 25rem;
+  }
+
+  .patient-table {
+    margin-top: 20px;
+  }
+
+  .tr--hove:hover {
+    color: grey;
+  }
+
+  .dot2--btn {
+    color: #000;
+    font-size: 20px;
+    font-weight: bold;
+  }
+
+  .dropdown {
+    position: absolute;
+    background-color: white;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 5px;
+    z-index: 1;
+}
+
+.dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.dropdown-item:hover {
+    background-color: #f0f0f0;
+}
+
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  overflow: auto;
+  height: auto;
+}
+
+.popup-content {
+  position: relative;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 800px; /* Increased width */
+  height: 970px; /* Increased height */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.close-button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  color: #888;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.close-button:hover {
+  color: #555;
+}
+
+.prof--img {
+  font-weight: 400;
+  font-size: 16px;
+  margin-top: 10px;
+  margin-bottom: 8px;
+}
+
+.popup-content form {
+  display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+/* .form--group { */
+  /* display: flex;
+  flex-direction: column;
+  width: calc(50% - 8px);  */
+/* } */
+
+.popup-content label {
+  font-weight: bold;
+  margin-bottom: 1px;
+}
+
+.popup-content input,
+.popup-content select {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 100%;
+}
+
+.edit--text {
+  font-size: larger;
+  /* font-weight: 600; */
+}
+
+/* Full-width styling for specific fields */
+.full--name {
+  grid-column: span 2; /* Full width across both columns */
+  margin-top: 16px;
+}
+
+.label--labels {
+  margin-bottom: 15px;
+}
+
+.prof--img {
+  font-size: larger;
+  font-weight: 600;
+  grid-column: span 2; /* Full width */
+  margin-top: 16px;
+}
+
+.head--header {
+  margin-top: 1px;
+}
+
+
+/* Permissions Table Styling */
+/* Permissions Table Styling */
+/* Permissions Table Styling */
+.permissions-table-container {
+  margin-top: 8px;
+  
+}
+
+.permissions-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 0.85rem; /* Reduced font size */
+}
+
+.permissions-table th,
+.permissions-table td {
+  padding: 2px;
+  vertical-align: middle;
+}
+
+.permissions-table th {
+  text-align: right;
+}
+
+.permissions-header th {
+  text-align: right; /* Keeps the current alignment */
+  font-weight: bold;
+  font-size: 0.85rem;
+  color: #333;
+  padding-right: 10px; /* Adds space to the right for better alignment */
+}
+
+.permissions-head {
+  text-align: right;
+  font-weight: bold;
+  color: #333;
+  font-size: 0.85rem; /* Smaller font size for headers */
+}
+
+.permission-label {
+  text-align: left;
+  padding-left: 10px;
+  font-weight: bold;
+  font-size: 0.85rem; /* Smaller font size for permission labels */
+}
+
+.checkbox--box input[type="checkbox"] {
+  transform: scale(0.5); /* Reduced checkbox size */
+}
+
+.both-btn {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  gap: 10px;
+  /* width: 40%; Ensure the container has sufficient width */
+  /* gap: 10px; Optional: add some gap between buttons */
+  
+}
+
+.cancel--btn, .save2--btn {
+  width: 120px;
+  padding: 10px 20px;
+    font-size: 14px;
+    margin-top: 30px;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 45%;
+}
+
+.save2--btn {
+  background-color: #4c956c;
+    color: white;
+    border: none;
+}
+
+.cancel--btn {
+  background-color: rgb(226, 192, 192);
+    color: red;
+    border: none;
+}
+
+.save2--btn:hover {
+  background-color: #5b886f;
+}
+
+.cancel--btn:hover {
+  background-color: rgb(194, 159, 159);
+}
+
+/* Button Wrapper */
+.table-button-wrapper2 {
+  display: flex;
+   justify-content: flex-start; 
+  padding-right: 20px;
+} 
+
+/* Bouncing Plus Button */
+.add-patient-button2 {
+  background-color: #4c956c;
+  border: none;
+  color: white;
+  font-size: 30px;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  animation: bounce 2s infinite;
+}
+
+/* Bounce animation */
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.add-patient-button2:hover {
+  background-color: #4c956c;
+}

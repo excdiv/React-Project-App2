@@ -1,0 +1,36 @@
+.personal-info-container {
+    display: flex;
+    gap: 20px; /* Adds space between sections */
+    align-items: flex-start; /* Aligns items at the top */
+}
+
+.form-container {
+    flex: 1; /* Takes up remaining space */
+}
+
+
+/* .personal-buttons2 {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.personal-delete2 {
+    margin-left: 13px;
+    cursor: pointer;
+    background-color: #4c956c;
+}
+
+.personal-save2 {
+    margin-right: 13px;
+    cursor: pointer;
+    background-color: #4c956c;
+} */
+
+/* .personal-delete2, .personal-save2 {
+    width: 45%;
+    padding: 10px 20px;
+    font-size: 14px;
+    margin-top: 30px;
+    border-radius: 4px;
+} */

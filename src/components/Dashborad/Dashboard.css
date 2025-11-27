@@ -4,6 +4,7 @@
     flex-wrap: wrap; /* Allows wrapping if the screen is small */
     justify-content: space-between; /* Distributes space between charts */
     margin-top: 2rem;
+    margin-bottom: 20px;
 }
 
 .custom-bar-chart {
@@ -27,21 +28,46 @@
 /* Ensuring the area chart is slightly larger */
 .custom-bar-chart2, .area-chart-container {
     flex: 1; 
-    padding: 20px;
+    padding: 35px 20px;
     background-color: #f9f9f9;
     border-radius: 0.5rem;
     min-width: 12.5rem; 
-    max-width: 90%;
-    width: 90.5rem; /* Set a fixed width */
-    height: 31.25rem; 
-    box-shadow: 1rem 0 1rem 0 gray;
+    /* max-width: 92%; */
+    width: 100%;
     display: flex;
     justify-content: center;
-    align-items: center; /* Center the chart vertically */
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid #dfdfdf;
+    overflow: hidden;
+    height: 30rem;
+}
+
+.area-chart-container .top {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.area-chart-container h3 {
+    font-size: 19.2px;
+}
+
+.top div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.1rem 0.7rem;
+    border-radius: 1rem;
+    background-color: #00945b;
+}
+
+.top h3:last-child {
+    color: #fff;
 }
 
 .custom-bar-chart h2 {
-    font-size: 1.3rem;
+    font-size: 19.2px;
 }
 
 .custom-bar-chart2, .area-chart-container h2 {
@@ -144,14 +170,15 @@
 .chart--wrapper {
     display: flex; /* Positions children side by side */
     justify-content: space-between; /* Space between chart and side container */
-    align-items: flex-start; /* Align items at the top */
-    padding: 20px;
+    align-items: flex-start;
+    margin-bottom: 5rem;
+    gap: 20px;
+    
 }
 
 .first {
     flex-grow: 1;/* Allows the chart to grow and take up available space */
     min-width: 0; /*Ensures the chart doesn’t shrink to a smaller width*/
-    margin-right: 1.25rem; /*Adds space between the chart and the side container*/
     max-width: 90rem; /* Set a max-width to limit the size */
 }
 
@@ -163,9 +190,37 @@
     padding: 20px;
     background-color: #f9f9f9;
     border-radius: 0.5rem;
-    margin-top: 0.9rem;
+    /*margin-bottom: -5rem;*/
     min-width: 250px;
-    max-width: 350px; /* Ensure the card wrapper doesn't stretch too much */
+    max-width: 350px;
+    border: 1px solid #dfdfdf;
+    width: 21rem;
+}
+
+.line {
+    width: 100%;
+    outline: 0.5px solid #f0f0f0;;
+}
+
+.profile--1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.profile--textimg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.profile--text {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 0.3rem;
+    flex-direction: column;
 }
 
 .profile-bar1 {
@@ -178,30 +233,28 @@
 
   .profile-img-container1 {
     display: flex;
-    justify-content: start;
-    align-items: start;
+    justify-content: center;
+    align-items: center;
     overflow: hidden;
     width: 3.5rem;
     height: 3.5rem;
-    border-radius: 50%;
+    border-radius: 0.5rem;
   }
 
-  .profile-img-container img {
-    width: 7rem;
+  .profile-img-container1 img {
+    width: 5rem;
   }
-
-
-.side--text{
-    font-size: 1.5rem;
-    font-weight: bold;
-}
 
 .text{
-    font-size: 1.2rem;
+    font-size: 1rem;
+}
+
+.side--text {
+    font-size: 19.2px;
 }
 
 .side--num{
-    font-size: 1.2rem;
+    font-size: 1rem;
     color: grey;
 }
 
@@ -209,13 +262,12 @@
     color: grey;
     display: flex;
     justify-content: end;
-    text-decoration-line: underline;
 }
 
 .appoint--time-container {
     max-width: 400px;  /* Adjust this width as needed */
     margin-left: auto; /* This pushes the container to the right */
-    margin-top: -35rem;
+    margin-top: -34.5rem;
     background-color: white;
     width: 30%; /* Adjust width as needed */
     padding: 20px; /* Add some padding inside the container */
@@ -235,7 +287,6 @@
 .appoint-item {
     display: flex;
     align-items: center;
-  
     position: relative;
 }
 

@@ -27,6 +27,25 @@ import AddMedicine from '../src/AddMedicine/AddMedicine';
 import OpenView from '../src/OpenView/OpenView';
 import Appointment2 from "../src/Sidebar/Components/Appointment2";
 import PatientAdd from "../src/PatientAdd/PatientAdd";
+import DropImage from './DropImage/DropImage';
+import Navigation from './Navigation/Navigation';
+import PersonalInformation from "../src/Navigation/PersonalInformation/PersonalInformation";
+import Patient2 from "../src/Navigation/PersonalInformation/Patient2";
+import Appoint from "../src/Navigation/PersonalInformation/Appoint";
+import Pay from "../src/Navigation/PersonalInformation/Pay";
+import Invoice3 from "../src/Navigation/PersonalInformation/Invoice3";
+import AccessControl from "../src/Navigation/PersonalInformation/AccessControl";
+import ChangePassword from "../src/Navigation/PersonalInformation/ChangePassword";
+import Dropped from './Dropped/Dropped';
+import PaymentsTable from "../src/components/Payments/PaymentsTable"
+import PaymentPreview from "../src/components/Payments/PaymentPreview"
+import EditPayment from "../src/components/Payments/EditPayment"
+import CreateInvoice from "../src/components/Invoices/CreateInvoice"
+import PersonalInfomation2 from "../src/components/Settings/PersonalInfomation2"
+import ChangePass from "../src/components/Settings/ChangePass"
+import data from "./components/Campaigns/data"
+import Cards from './components/Campaigns/Cards';
+
 
 function App() {
     return (    
@@ -51,6 +70,7 @@ function App() {
                 <Route path="/settings" element={<Settings />} />
                 <Route path="/medical-record" element={<MedicalRecord />} />
                 <Route path="/drop-zone" element={<Dropzone />} />
+                <Route path='/drop-image' element={<DropImage />} />
                 <Route path="/add-medicine" element={<AddMedicine />} />
                 <Route path="/open-view" element={<OpenView />} />
                 <Route path="/invoice" element={<Invoice2 />} /> {/* Adjusted path */}
@@ -60,7 +80,28 @@ function App() {
                 <Route path="/dental-chart" element={<DentalChart />} />
                 <Route path="/patient-info" element={<PatientsInfo />} />
                 <Route path="/health-info" element={<HealthInfo />} />
-                <Route path="/add-medical-record" element={<AddMedicalRecord />} /> 
+                <Route path="/add-medical-record" element={<AddMedicalRecord />} />
+                <Route path='/navi-gation' element={<Navigation />} />
+                <Route path='/personal-information' element={<PersonalInformation />} />
+                <Route path='/patient2' element={<Patient2 />} />
+                <Route path='/appoint' element={<Appoint />} />
+                <Route path='/pay' element={<Pay />} />
+                <Route path='/in-voice' element={<Invoice3 />} />
+                <Route path='/access-control' element={<AccessControl />} />
+                <Route path='/change-password' element={<ChangePassword />} />
+                <Route path='/dropped' element={<Dropped />} />
+                <Route path='payments-table' element={<PaymentsTable />} />
+                <Route path='payment-preview' element={<PaymentPreview />} />
+                <Route path='edit-payment' element={<EditPayment />} />
+                <Route path='create-invoice' element={<CreateInvoice />} />
+                <Route path='person-info' element={<PersonalInfomation2 />} />
+                <Route path='chan-pass' element={<ChangePass />} />
+                <Route path='data' element={<data />} />
+                <Route path='cards' element={<Cards />} />
+                
+
+
+                
             </Routes> 
         </Router>
     );

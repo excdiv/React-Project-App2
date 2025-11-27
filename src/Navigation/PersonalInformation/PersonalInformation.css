@@ -1,0 +1,60 @@
+.personal--info {
+  background-color: #ffffff;
+  border-radius: 5px;
+  height: 800px;
+  
+}
+
+.personal--text{
+  margin: 10px;
+  padding: 10px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.dropped {
+  margin: 10px;
+  padding: 8px;
+}
+
+.label--text {
+  padding: 10px;
+  
+}
+
+.input--info {
+  width: 900px;
+  margin-left: 6px;
+  
+}
+
+.personal-buttons {
+  display: flex;
+  justify-content: space-between;
+  /* width: 100%; */
+  gap: 10px;
+  /* width: 40%; Ensure the container has sufficient width */
+  /* gap: 10px; Optional: add some gap between buttons */
+  
+  
+}
+
+.personal--save, .personal--delete {
+  width: 120px;
+  padding: 10px 20px;
+    font-size: 14px;
+    margin-top: 30px;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 45%;
+}
+
+.personal--save {
+  background-color: #00945b;
+  margin-right:  13px;
+}
+
+.personal--delete {
+  background-color: rgb(201, 142, 142);
+  margin-left:  13px;
+}

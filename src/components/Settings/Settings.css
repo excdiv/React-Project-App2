@@ -1,0 +1,40 @@
+.sidelink {
+    width: 30rem;
+    background-color: #ffffff;
+    padding: 60px;
+    height: 38rem;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+}
+
+.personal-buttons2 {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.personal-delete2 {
+    margin-left: 13px;
+    cursor: pointer;
+    background-color: #4c956c;
+    color: #ffffff;
+}
+
+.personal-save2 {
+    margin-right: 13px;
+    cursor: pointer;
+    background-color: #4c956c;
+    color: #ffffff;
+}
+
+.personal-delete2, .personal-save2 {
+    width: 45%;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 30px;
+    border-radius: 4px;
+}

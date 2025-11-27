@@ -272,8 +272,10 @@ const AreaChart = () => {
 
     return (
       <div className="custom-bar-chart2 area-chart-container">
-        <h3>Earning Reports</h3>
-        <h3 className="value">5.44%</h3>
+        <div className="top">
+            <h3>Earning Reports</h3>
+            <div><h3 className="value">5.44%</h3></div>
+        </div>
         <Line options={options} data={data} />
       </div>
     ) 
@@ -303,36 +305,78 @@ function Dashboard() {
                     </div>
                      <div className="side--container">
                        <h2 className="side--text">Recent Patients</h2>
-                     <div>
-                     {/* <div className="profile-bar1">
-                        <div className="profile-img-container1">
-                          <img src="/images/first-face.jpeg" alt="Profile" />
-                       </div>
-                      </div> */}
-                         <h3 className="text" style={{color: '#000', fontWeight: 'bold'}}>Amina Smith</h3>
-                         <h3 className="side--num">+1 768 675 876</h3>
-                         <span className="span--text">2:00 PM</span>
-                      </div>
-                       <div>
-                          <h3 className="text" style={{color: '#000', fontWeight: 'bold'}}>Manhill Khan</h3>
-                         <h3 className="side--num">+1 666 234 896</h3>
-                         <span className="span--text">2:00 PM</span>
+                        <div className="profile--1">
+                            <div className="profile--textimg">
+                                <div className="profile-img-container1">
+                                    <img src="/images/man-face4.jpg" alt="Profile" />
+                                </div>
+                                <div className="profile--text">
+                                    <h3 className="text" style={{color: '#000', fontWeight: 'bold'}}>John Doe</h3>
+                                    <h3 className="side--num">+1 724 675 456</h3>
+                                </div>
+                            </div>
+                            <span className="span--text">2:00 PM</span>
                         </div>
-                       <div>
-                         <h3 className="text" style={{color: '#000', fontWeight: 'bold'}}>Alex Morgan</h3>
-                         <h3 className="side--num">+1 656 276 987</h3>
-                          <span className="span--text">2:00 PM</span>
-                     </div>
-                      <div>
-                         <h3 className="text" style={{color: '#000', fontWeight: 'bold'}}>John Doe</h3>
-                         <h3 className="side--num">+1 863 853 456</h3>
-                         <span className="span--text">2:00 PM</span>
-                     </div>
-                      <div>
-                         <h3 className="text" style={{color: '#000', fontWeight: 'bold'}}>David Beckham</h3>
-                         <h3 className="side--num">+1 098 563 786</h3>
-                         <span className="span--text">2:00 PM</span>
-                      </div>
+
+                        <span className="line"></span>
+
+                        <div className="profile--1">
+                            <div className="profile--textimg">
+                                <div className="profile-img-container1">
+                                    <img src="/images/man-face.jpg" alt="Profile" />
+                                </div>
+                                <div className="profile--text">
+                                    <h3 className="text" style={{color: '#000', fontWeight: 'bold'}}>Hugo Lloris</h3>
+                                    <h3 className="side--num">+1 768 675 234</h3>
+                                </div>
+                            </div>
+                            <span className="span--text">1:00 PM</span>
+                        </div> 
+
+                        <span className="line"></span>
+
+                        <div className="profile--1">
+                            <div className="profile--textimg">
+                                <div className="profile-img-container1">
+                                    <img src="/images/man-face2.jpg" alt="Profile" />
+                                </div>
+                                <div className="profile--text">
+                                    <h3 className="text" style={{color: '#000', fontWeight: 'bold'}}>Michael Owen</h3>
+                                    <h3 className="side--num">+1 768 099 823</h3>
+                                </div>
+                            </div>
+                            <span className="span--text">4:00 PM</span>
+                        </div> 
+
+                        <span className="line"></span>
+
+                        <div className="profile--1">
+                            <div className="profile--textimg">
+                                <div className="profile-img-container1">
+                                    <img src="/images/woman-face 1.jpg" alt="Profile" />
+                                </div>
+                                <div className="profile--text">
+                                    <h3 className="text" style={{color: '#000', fontWeight: 'bold'}}>Amina Smith</h3>
+                                    <h3 className="side--num">+1 768 675 876</h3>
+                                </div>
+                            </div>
+                            <span className="span--text">2:00 PM</span>
+                        </div> 
+
+                        <span className="line"></span>
+
+                        <div className="profile--1">
+                            <div className="profile--textimg">
+                                <div className="profile-img-container1">
+                                    <img src="/images/woman-face4.jpg" alt="Profile" />
+                                </div>
+                                <div className="profile--text">
+                                    <h3 className="text" style={{color: '#000', fontWeight: 'bold'}}>Alex Morgan</h3>
+                                    <h3 className="side--num">+1 168 675 076</h3>
+                                </div>
+                            </div>
+                            <span className="span--text">2:00 PM</span>
+                        </div>           
                    </div>
                </div>
                <DashboardCard />

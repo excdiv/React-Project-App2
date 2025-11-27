@@ -1,0 +1,56 @@
+.check--info {
+    background-color: #ffffff;
+  border-radius: 5px;
+  height: 450px;
+  width: 900px;
+}
+
+.head {
+    margin: 10px;
+  padding: 10px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.both--btn {
+    display: flex;
+    justify-content: space-between;
+    /* width: 100%; */
+    gap: 10px;
+    /* width: 40%; Ensure the container has sufficient width */
+    /* gap: 10px; Optional: add some gap between buttons */
+    
+  }
+  
+  .cancel--btn2, .save2--btn2 {
+    width: 120px;
+    padding: 10px 20px;
+      font-size: 14px;
+      margin-top: 30px;
+      border-radius: 4px;
+      cursor: pointer;
+      width: 45%;
+  }
+
+  .save2--btn2 {
+    background-color: #4c956c;
+      color: white;
+      margin-right: 10px;
+      border: none;
+  }
+  
+  .cancel--btn2 {
+    background-color: rgb(233, 211, 211);
+      color: red;
+      margin-left: 8px;
+      border: none;
+  }
+  
+  .save2--btn2:hover {
+    background-color: #5b886f;
+  }
+  
+  .cancel--btn2:hover {
+    background-color: rgb(158, 118, 118);
+  }
+  
